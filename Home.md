@@ -1,4 +1,4 @@
-# Cardinal Market: Intern Quick Start
+# Cardinal Market: Team Quick Start
 
 How to get the site on your computer, edit it, and send your changes to GitHub.
 
